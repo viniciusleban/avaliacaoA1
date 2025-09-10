@@ -1,0 +1,43 @@
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-img-carousel {
+  height: 550px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 15px;
+  border-radius: 5px;
+}
+.card-img-exemplos {
+  height: 350px;
+  width: 350px;
+  object-fit: cover;
+}
+
+.foto-cliente {
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+}
+
+.foto-funcionario {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+}
+
+.whatsapp-icone {
+  width: 50px;
+  height: auto;
+}
+
+#whatsapp-botao {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
